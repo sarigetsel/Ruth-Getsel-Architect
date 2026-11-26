@@ -111,18 +111,26 @@ function openGallery(type) {
                         href: 'room/עוזרי חדר ילדים סקיצה ראשונית.pdf',
                         title: 'סקיצה ראשונית',
                         note: 'הקונספט והשלב הראשון של התכנון'
+                    },
+                    {
+                        href: 'room/חלוקת ארונות סכמתי-עוזרי.pdf',
+                        title: 'חלוקת ארונות סכמטית',
+                        note: 'פריסות ומידות הארונות'
                     }
                 ]
             }
         ]);
     } else if(type === 'apartment') {
         title.innerText = 'דירה משפחת פנסחי';
-        imagesDiv.innerHTML = mediaGallery('הדמיית חדר שינה והדמייה סכמתית של הסלון', [
+        imagesDiv.innerHTML = mediaGallery('הדמיית חדר שינה, סרטון הסלון ותכנון הנמכות הגבס', [
             {
                 kind: 'images',
                 title: 'הדמיות',
                 items: [
-                    { src: 'apartment/Gemini_Generated_Image_fbsy8nfbsy8nfbsy.jpg', alt: 'הדמיית חדר שינה, דירה משפחת פנסחי' }
+                    { src: 'apartment/Gemini_Generated_Image_fbsy8nfbsy8nfbsy.jpg', alt: 'הדמיית חדר שינה, דירה משפחת פנסחי' },
+                    { src: 'apartment/משפחת פנחסי (1).png', alt: 'דלפק ישיבה עם שלושה כיסאות' },
+                    { src: 'apartment/משפחת פנחסי (2).png', alt: 'פינת אוכל, מדרגות וספרייה' },
+                    { src: 'apartment/משפחת פנחסי (3).png', alt: 'פינת אוכל וספה' }
                 ]
             },
             {
@@ -134,6 +142,17 @@ function openGallery(type) {
                         poster: 'apartment/poster-salon.jpg',
                         title: 'הדמייה סכמתית של הסלון',
                         note: 'מבט על פינת האוכל, הישיבה והמטבח'
+                    }
+                ]
+            },
+            {
+                kind: 'docs',
+                title: 'מסמכים',
+                items: [
+                    {
+                        href: 'apartment/הנמכות גבס.pdf',
+                        title: 'הנמכות גבס',
+                        note: 'תכנון הנמכות והתקרות'
                     }
                 ]
             }
