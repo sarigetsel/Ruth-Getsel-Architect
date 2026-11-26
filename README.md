@@ -1,31 +1,26 @@
-# אתר אדירכלות רות גצל
+# Ruth Getsel – Architecture & Interior Design Portfolio
 
-ברוכים הבאים לפרויקט אתר אדירכלות של רות גצל!
+A responsive multi-page portfolio website showcasing architectural and interior design projects, built with vanilla web technologies.
 
-## מבנה הפרויקט
-- `RutGetsel.html` — דף הבית של האתר
-- `style.css` — קובץ עיצוב (CSS)
-- `script.js` — קובץ סקריפטים (JavaScript)
-- `FinalProject/` — תיקיית פרויקט סופי
-- `kindergarten/` — תיקיית גן ילדים
-- `kitchen/` — תיקיית מטבח
-- `flowerShop/` - תיקיית חנות פרחים במילאנו
-- `officeBuilding/` - תיקיית בניין משרדים
-- `kitchen2/` -תיקיית הדמיית מטבח
-- `villa/` -תיקיית וילה
+## 📂 Project Structure
+- `RutGetsel.html` — Main landing page
+- `style.css` — Custom styling and responsive layout
+- `script.js` — Interactive UI behavior and navigation logic
+- `FinalProject/` — Capstone architectural project showcase
+- `kindergarten/` — Kindergarten design concept
+- `kitchen/` & `kitchen2/` — Kitchen interior design & 3D renders
+- `flowerShop/` — Milan boutique flower shop concept
+- `officeBuilding/` — Commercial office building design
+- `villa/` — Private residential villa project
 
+## 🚀 How to Run
+1. Clone or download the repository.
+2. Open `RutGetsel.html` (or `index.html`) directly in any modern web browser.
 
-## איך להפעיל
-1. פתחו את הקובץ `index.html` בדפדפן.
-2. ודאו שכל הקבצים הנלווים (CSS, JS) נמצאים באותה תיקייה.
-
-## טכנולוגיות
-- HTML
-- CSS
-- JavaScript
-
-## יוצרת האתר
-שרי גצל
+## 🛠️ Tech Stack
+- **HTML5**
+- **CSS3**
+- **JavaScript (ES6)**
 
 ---
-בהצלחה!
+Developed by **Sari Getsel**
