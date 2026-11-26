@@ -2,6 +2,8 @@
 
 A responsive multi-page portfolio website showcasing architectural and interior design projects, built with vanilla web technologies.
 
+https://github.com/user-attachments/assets/227ff61b-b44a-4faa-87b3-a44df2ac3d94
+
 ## 📂 Project Structure
 - `RutGetsel.html` — Main landing page
 - `style.css` — Custom styling and responsive layout
